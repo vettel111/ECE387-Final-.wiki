@@ -1,4 +1,4 @@
-**__Arduino RFID Solenoid Lock__**
+**__Arduino RFID Lock__**
 
 **ECE 387 Project Proposal**
 
