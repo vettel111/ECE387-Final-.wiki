@@ -46,7 +46,7 @@ Working Video: https://youtu.be/fjalfnmXwZE
 
 * Jumpers: $2
 
-### Total: 3.54
+### Total: 37.54
 
 
 
