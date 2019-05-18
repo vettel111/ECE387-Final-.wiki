@@ -18,26 +18,35 @@ The Figure above is the demo I build. When we use ID card or Bluetooth to unlock
 ![](https://images-na.ssl-images-amazon.com/images/I/61H2HVrbU2L._SL1010_.jpg)
 
 An RFID system consists of two main components, a transponder or a tag which is located on the object that we want to be identified, and a transceiver or a reader.
-
 The RFID reader consist of a radio frequency module, a control unit and an antenna coil which generates high frequency electromagnetic field. On the other hand, the tag is usually a passive component, which consist of just an antenna and an electronic microchip, so when it gets near the electromagnetic field of the transceiver, due to induction, a voltage is generated in its antenna coil and this voltage serves as power for the microchip.
 
+* Bluetooth Module and app control
+
+This part in an android or computer controlled Arduino Buletooth servo door-lock, basically it's a door lock that is locked or inlocked using an Android app that controls a servo via bluetooth. There are 1k ohm and 2k ohm resistor for Bluetooth modules divider circuit. When we open the app, the app tells the Arduino to unlock the door by sendind a command by the Bluetooth module. The Arduino recives the command and unlock the locker, and after the few second the , the lock will reset.
 
 ### Result:
 
+Working Video: https://youtu.be/fjalfnmXwZE
+
 ### components & Costs:
 
-* Arduino UNO 
+* Arduino UNO *1 :$11.86
 
-* Relay Module 
+* Servo Module *1 :$1.7
 
-* RFID Sensor 
+* RFID Sensor*1 :$5.49
 
-* Solenoid Lock 
+* HC-05 6 Pin Wireless Bluetooth RF Transceiver Module *1 :$8.49 
 
-* LED 
+* LED * 2:$0.5
 
-* Buzzer 
+* Buzzer*1 :$0.5
 
-* Breadboard 
+* Breadboard *2 :$3
 
-* Jumpers
+* Jumpers: $2
+
+### Total: 3.54
+
+
+
